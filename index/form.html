@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+
+    <main>
+        <form action="" class="formulario" id="formulario">
+            <div class="formulario__grupo" id="grupo__usuario">
+                <label for="usuario" class="formulario__label">Usuario:</label>
+                <div class="formulario__grupo__input">
+                    <input type="text" name="usuario" class="formulario__input" id="usuario" placeholder="Usuario">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">Usuario está mal escrito</p>
+                </div>
+            </div>
+
+            <div class="formulario__grupo" id="grupo__nombre">
+                <label for="nombre" class="formulario__label">Nombre:</label>
+                <div class="formulario__grupo__input">
+                    <input type="text" name="nombre" class="formulario__input" id="nombre" placeholder="nombre">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">Nombre está mal escrito</p>
+                </div>
+            </div>
+
+            <div class="formulario__grupo" id="grupo__contrasenia">
+                <label for="contrasenia" class="formulario__label">Contraseña:</label>
+                <div class="formulario__grupo__input">
+                    <input type="password" name="contrasenia" class="formulario__input" id="contrasenia" placeholder="Contraseña">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">Contraseña está mal escrito</p>
+                </div>
+            </div>
+
+            <div class="formulario__grupo" id="grupo__contrasenia2">
+                <label for="contrasenia2" class="formulario__label">Vuelve a ingresar la contraseña:</label>
+                <div class="formulario__grupo__input">
+                    <input type="password" name="contrasenia2" class="formulario__input" id="contrasenia2" placeholder="Contraseña">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">Ambas contraseñas deben ser iguales</p>
+                </div>
+            </div>
+
+             <div class="formulario__grupo" id="grupo__correo">
+                <label for="correo" class="formulario__label">Correo Electrónico:</label>
+                <div class="formulario__grupo__input">
+                    <input type="text" name="correo" class="formulario__input" id="correo" placeholder="Correo Electrónico">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">El correo debe estar bien escrito</p>
+                </div>
+            </div>
+
+            <div class="formulario__grupo" id="grupo__telefono">
+                <label for="telefono" class="formulario__label">Teléfono:</label>
+                <div class="formulario__grupo__input">
+                    <input type="text" name="telefono" class="formulario__input" id="telefono" placeholder="telefono">
+                    <i class="fas fa-times-circle formulario__icon-error"></i>
+                    <p class="formulario__input-error">El teléfono solo debe contener numeros. </p>
+                </div>
+            </div>
+
+            <!-- Grupo: Terminos  y Condiciones -->
+            <div class="formulario__grupo formulario__grupo-terminos" id="grupo__terminos-condiciones">
+                <label class="formulario__label" for="terminos-condiciones">
+                    <input class="formulario__checkbox" type="checkbox" name="terminos-condiciones" id="terminos-condiciones">
+                    Acepto los terminos y condiciones
+                </label>
+            </div>
+
+
+            <!-- BOTONES DE ENVÍO DE FORMULARIO ----- -->
+             <div class="formulario__mensaje" id="formulario__mensaje">
+                <p><i class="fas fa-exclamation-triangle"></i><span>Error al enviar el formulario!!</span></p>
+
+             </div>
+
+             <div class="formulario__grupo formulario__grupo-btn-enviar">
+                <button type="submit" class="formulario__btn">ENVIAR</button>
+                <p class="formulario__mensaje-exito" id="formulario__mensaje-exito">El formulario se envío correctamente! </p>
+             </div>
+
+        </form>
+    </main>
+<script src="../js/validacion.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</body>
+</html>
